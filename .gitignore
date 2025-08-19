@@ -1,0 +1,17 @@
+*.class
+.vscode/
+
+# Ignore logs
+*.log
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore temporary / backup files
+*~
+*.swp
+*.tmp
+
+
+
